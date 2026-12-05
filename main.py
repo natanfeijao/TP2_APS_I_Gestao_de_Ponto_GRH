@@ -1,4 +1,4 @@
-"""Ponto de entrada: monta dados de exemplo (Novembro/2026) e gera o fechamento."""
+"""Entrada: monta exemplo (Novembro/2026) e gera o fechamento."""
 from datetime import time
 
 from modelos import Funcionario, RegistroPonto, TipoContrato
